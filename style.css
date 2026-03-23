@@ -1,0 +1,68 @@
+/* ----------- BACKGROUND ----------- */
+body {
+    background-color: #f4f6f9;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+/* ----------- TITLE ----------- */
+.title {
+    text-align: center;
+    font-size: 36px;
+    font-weight: bold;
+    color: #4B0082;
+    margin-bottom: 20px;
+}
+
+/* ----------- CARD ----------- */
+.card {
+    background-color: #ffffff;
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 2px 2px 12px rgba(0,0,0,0.1);
+    margin-bottom: 20px;
+}
+
+/* ----------- METRIC BOX ----------- */
+.metric-box {
+    background: linear-gradient(135deg, #6a0dad, #9b30ff);
+    color: white;
+    padding: 20px;
+    border-radius: 15px;
+    text-align: center;
+    margin-top: 15px;
+}
+
+.metric-box h1 {
+    font-size: 40px;
+    margin: 0;
+}
+
+/* ----------- BUTTON ----------- */
+.stButton > button {
+    background-color: #6a0dad;
+    color: white;
+    border-radius: 10px;
+    padding: 8px 20px;
+    border: none;
+    font-weight: bold;
+}
+
+.stButton > button:hover {
+    background-color: #4B0082;
+}
+
+/* ----------- TABLE HEADER ----------- */
+thead tr th {
+    background-color: #6a0dad !important;
+    color: white !important;
+}
+
+/* ----------- HOVER ----------- */
+tbody tr:hover {
+    background-color: #f1f1f1;
+}
+
+/* ----------- RISK COLORS ----------- */
+.high { color: red; font-weight: bold; }
+.moderate { color: orange; font-weight: bold; }
+.low { color: green; font-weight: bold; }
